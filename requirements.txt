@@ -44,7 +44,7 @@ pyflakes==4.1.0
     # via flake8
 pygments==2.21.0
     # via pytest
-pylint==4.1.4
+pylint==4.1.5
     # via rislive-py (pyproject.toml)
 pytest==9.2.0
     # via rislive-py (pyproject.toml)
